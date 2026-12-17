@@ -30,7 +30,7 @@ Menu numbers restart inside each category; the `#` column shows the number you t
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/desolateos/desolateos.git
+git clone https://github.com/desolateos/desolate-toolkit.git
 cd desolateos
 python -m pip install -r requirements.txt
 python desolateos.py
