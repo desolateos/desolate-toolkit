@@ -1,4 +1,4 @@
-# desolate-toolkit-
+# desolate-toolkit
 
 Console OSINT, pentest and crypto toolkit by me: **@desolateos**.  
 38 tools in one pink terminal UI — usable as an interactive menu or straight from the command line. No tokens or paid API keys are required for the core feature set.
