@@ -3,6 +3,14 @@
 Console OSINT, pentest and crypto toolkit by me: **@desolateos**.  
 38 tools in one pink terminal UI — usable as an interactive menu or straight from the command line. No tokens or paid API keys are required for the core feature set.
 
+## Screenshots
+
+![Main menu](main-menu.png)
+
+![Hash cracker](hash-cracker.png)
+
+![Credits](credits.png)
+
 ## Highlights
 
 - **Discord OSINT** — invite inspector (guild, inviter, boosts, vanity URL), snowflake user lookup, bot metadata + OAuth2 invite links, read-only webhook check.
