@@ -1,0 +1,6 @@
+requests>=2.28.0
+colorama>=0.4.6
+# Optional: unlocks carrier/line-type/timezone in phone analyzer
+# phonenumbers>=8.13.0
+# Optional: richer Instagram profile data (falls back to public meta tags without it)
+# instaloader>=4.9.0
