@@ -31,7 +31,7 @@ Requires Python 3.9+.
 
 ```bash
 git clone https://github.com/desolateos/desolate-toolkit.git
-cd desolateos
+cd desolate-toolkit
 python -m pip install -r requirements.txt
 python desolateos.py
 ```
